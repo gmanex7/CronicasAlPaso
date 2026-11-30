@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crónicas al paso</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="encabezado">
+        <nav class="navegacion">
+            <div class="marca">
+                <img src="imagenes/icono.jpg" alt="Icono de Crónicas al paso" class="logo">
+                <div>
+                    <h1>Crónicas al paso</h1>
+                    <p class="subtitulo">Críticas y opiniones</p>
+                </div>
+            </div>
+
+            <ul class="menu">
+                <li><a href="index.html">Inicio</a></li>
+                <li class="desplegable">
+                    <a href="#">Secciones</a>
+                    <ul class="submenu">
+                        <li><a href="video-juegos.html">Videojuegos</a></li>
+                        <li><a href="musica.html">Música</a></li>
+                        <li><a href="peliculas-y-series.html">Películas y series</a></li>
+                    </ul>
+                </li>
+                <li><a href="acercaDe.html">Acerca de</a></li>
+                <li><a href="multimedia.html">Multimedia</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="portada">
+            <div class="texto-portada">
+                <span class="etiqueta">ARCHIVO PERSONAL — GMAN_EX7</span>
+                <h2>Revista <strong>Crónicas al paso</strong></h2>
+                <p>
+                    <strong>Crónicas al paso</strong> es una revista-gaveta donde guardo aquellas historias y melodías 
+                    que se quedan a vivir conmigo mucho después de los créditos finales o el cierre de una película o serie. 
+                    Es un archivo personal en el que colecciono recuerdos en forma de pequeños ensayos e impresiones 
+                    sobre videojuegos, bandas sonoras y cine, escritos desde la experiencia propia y sin el ruido 
+                    de la crítica convencional. Al mismo tiempo, es un espacio abierto para cualquiera que desee leer 
+                    y compartir miradas afines.
+                </p>
+                <p>
+                    Aquí encontrarás, en síntesis, una parte de mí abierta al público: textos que fui redactando con 
+                    el paso del tiempo y que hoy decido compartir, con la esperanza de que algún día sean tantos 
+                    que superen mis propios días de vida.
+                </p>
+            </div>
+
+            <div class="imagen-portada">
+                <img src="imagenes/img-hero.jpg" alt="Estatua de un ángel delante de unas escaleras con fondo selvático">
+            </div>
+        </section>
+
+        <section id="carrusel" class="destacados">
+            <div class="cabecera-carrusel">
+                <div>
+                    <span class="etiqueta">EXPLORAR LA GAVETA</span>
+                    <h2>Lecturas destacadas</h2>
+                </div>
+                <div class="controles-carrusel">
+                    <button type="button" id="btn-anterior" aria-label="Anterior">←</button>
+                    <button type="button" id="btn-siguiente" aria-label="Siguiente">→</button>
+                </div>
+            </div>
+
+            <div class="contenedor-carrusel">
+                <div class="diapositivas" id="pista-carrusel">
+                    <article class="diapositiva activa">
+                        <img src="imagenes/car1.jpg" alt="Crónicas sobre videojuegos">
+                        <div class="leyenda">
+                            <span class="etiqueta">01 / VIDEOJUEGOS</span>
+                            <h3>Mundos que dejan huella</h3>
+                            <p>Sistemas, atmósferas y relatos interactivos que acompañan más allá de la pantalla.</p>
+                            <a href="video-juegos.html" class="boton-secundario">Ir a Videojuegos</a>
+                        </div>
+                    </article>
+
+                    <article class="diapositiva">
+                        <img src="imagenes/car2.jpg" alt="Crónicas sobre música y bandas sonoras">
+                        <div class="leyenda">
+                            <span class="etiqueta">02 / MÚSICA</span>
+                            <h3>Melodías en la memoria</h3>
+                            <p>Bandas sonoras y piezas musicales que se vuelven parte de nuestra propia historia.</p>
+                            <a href="musica.html" class="boton-secundario">Ir a Música</a>
+                        </div>
+                    </article>
+
+                    <article class="diapositiva">
+                        <img src="imagenes/car3.jpg" alt="Crónicas sobre películas y series">
+                        <div class="leyenda">
+                            <span class="etiqueta">03 / PELÍCULAS Y SERIES</span>
+                            <h3>Fotogramas para volver</h3>
+                            <p>Historias visuales y silencios que invitan a detener el tiempo y mirar con calma.</p>
+                            <a href="peliculas-y-series.html" class="boton-secundario">Ir a Películas y series</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="indicadores-carrusel" id="indicadores">
+                    <button type="button" class="punto activo" data-indice="0" aria-label="Diapositiva 1"></button>
+                    <button type="button" class="punto" data-indice="1" aria-label="Diapositiva 2"></button>
+                    <button type="button" class="punto" data-indice="2" aria-label="Diapositiva 3"></button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="pie">
+        <div class="columnas-pie">
+            <div class="columna-marca">
+                <h2>CRÓNICAS AL PASO</h2>
+                <p>
+                    Revista de críticas y memorias. Un espacio independiente dedicado a guardar impresiones 
+                    sobre videojuegos, música y cine sin estigmas y sin prisas.
+                </p>
+            </div>
+
+            <div class="columna-enlaces">
+                <h3>Enlaces rápidos</h3>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="video-juegos.html">Videojuegos</a></li>
+                    <li><a href="musica.html">Música</a></li>
+                    <li><a href="peliculas-y-series.html">Películas y series</a></li>
+                    <li><a href="acercaDe.html">Acerca de</a></li>
+                    <li><a href="multimedia.html">Multimedia</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+
+            <div class="columna-buzon">
+                <h3>Buzón y contacto</h3>
+                <p>
+                    ¿Hay algún juego, álbum o película que creas que debería visitar en una próxima entrada?
+                </p>
+                <a href="contacto.html" class="boton-principal">Escríbeme</a>
+            </div>
+        </div>
+
+        <div class="creditos">
+            <p>© 2026 Crónicas al paso. Todos los derechos reservados.</p>
+            <p>Edición N° 2</p>
+        </div>
+    </footer>
+
+    <script>
+        const diapositivas = document.querySelectorAll('.diapositiva');
+        const puntos = document.querySelectorAll('.punto');
+        const btnAnterior = document.getElementById('btn-anterior');
+        const btnSiguiente = document.getElementById('btn-siguiente');
+        let indiceActual = 0;
+
+        function mostrarDiapositiva(nuevoIndice) {
+            if (nuevoIndice < 0) {
+                indiceActual = diapositivas.length - 1;
+            } else if (nuevoIndice >= diapositivas.length) {
+                indiceActual = 0;
+            } else {
+                indiceActual = nuevoIndice;
+            }
+
+            diapositivas.forEach((slide, i) => {
+                slide.classList.toggle('activa', i === indiceActual);
+            });
+
+            puntos.forEach((punto, i) => {
+                punto.classList.toggle('activo', i === indiceActual);
+            });
+        }
+
+        btnAnterior.addEventListener('click', () => {
+            mostrarDiapositiva(indiceActual - 1);
+        });
+
+        btnSiguiente.addEventListener('click', () => {
+            mostrarDiapositiva(indiceActual + 1);
+        });
+
+        puntos.forEach((punto) => {
+            punto.addEventListener('click', () => {
+                const indice = parseInt(punto.getAttribute('data-indice'), 10);
+                mostrarDiapositiva(indice);
+            });
+        });
+
+        setInterval(() => {
+            mostrarDiapositiva(indiceActual + 1);
+        }, 6500);
+    </script>
+</body>
+</html>
