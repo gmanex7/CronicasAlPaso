@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buzón y Contacto — Crónicas al paso</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="encabezado">
+        <nav class="navegacion">
+            <div class="marca">
+                <img src="imagenes/icono.jpg" alt="Icono de Crónicas al paso" class="logo">
+                <div>
+                    <h1>Crónicas al paso</h1>
+                    <p class="subtitulo">Críticas y opiniones</p>
+                </div>
+            </div>
+
+            <ul class="menu">
+                <li><a href="index.html">Inicio</a></li>
+                <li class="desplegable">
+                    <a href="#">Secciones</a>
+                    <ul class="submenu">
+                        <li><a href="video-juegos.html">Videojuegos</a></li>
+                        <li><a href="musica.html">Música</a></li>
+                        <li><a href="peliculas-y-series.html">Películas y series</a></li>
+                    </ul>
+                </li>
+                <li><a href="acercaDe.html">Acerca de</a></li>
+                <li><a href="multimedia.html">Multimedia</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="cabecera-seccion" class="introduccion-pagina">
+            <span class="etiqueta">BUZÓN DE LA GAVETA</span>
+            <h2>Deja tu veredicto, una sugerencia o una obra pendiente</h2>
+            <p class="bajada">
+                Este cuaderno se escribe en solitario, pero se enriquece con quienes pasan a leer. Dime qué 
+                te pareció el espacio, qué mejorarías o qué historia debería entrar en la próxima edición.
+            </p>
+        </section>
+
+        <section id="seccion-contacto" class="grid-contacto">
+            <aside class="info-buzon">
+                <span class="etiqueta">CORRESPONDENCIA ABIERTA</span>
+                <h3>¿Qué va directo al cajón?</h3>
+                <p>
+                    No hace falta escribir un ensayo largo. Basta una nota rápida para saber que estuviste 
+                    por aquí o para dejar una pista sobre algo que valga la pena descubrir.
+                </p>
+
+                <ul class="lista-motivos">
+                    <li>
+                        <strong>Tu veredicto del sitio:</strong> Si te gustó la estética, si algún dibujo o texto te llamó la atención, o si algo no te convenció.
+                    </li>
+                    <li>
+                        <strong>Sugerencias y mejoras:</strong> Ideas sobre secciones nuevas, detalles visuales o temas que te gustaría ver.
+                    </li>
+                    <li>
+                        <strong>Obras recomendadas:</strong> Ese juego, banda sonora o película que sientes que encaja con el espíritu de esta gaveta.
+                    </li>
+                </ul>
+            </aside>
+
+            <div class="contenedor-formulario">
+                <form id="formulario-buzon" class="formulario-editorial" action="#" method="post" novalidate>
+                    <div class="fila-doble">
+                        <div class="campo-grupo">
+                            <label for="nombre">Tu nombre o apodo *</label>
+                            <input type="text" id="nombre" name="nombre" placeholder="Ej. Alex / Noctis_99">
+                            <span class="error-campo" id="error-nombre"></span>
+                        </div>
+
+                        <div class="campo-grupo">
+                            <label for="correo">Correo electrónico *</label>
+                            <input type="email" id="correo" name="correo" placeholder="tu@correo.com">
+                            <span class="error-campo" id="error-correo"></span>
+                        </div>
+                    </div>
+
+                    <div class="campo-grupo">
+                        <label>¿Qué te pareció Crónicas al paso? *</label>
+                        <div class="grupo-veredicto">
+                            <label class="opcion-veredicto">
+                                <input type="radio" name="veredicto" value="Me encantó">
+                                <span>Me encantó el espacio</span>
+                            </label>
+                            <label class="opcion-veredicto">
+                                <input type="radio" name="veredicto" value="Bien, con cosas por pulir">
+                                <span>Bien, con cosas por pulir</span>
+                            </label>
+                            <label class="opcion-veredicto">
+                                <input type="radio" name="veredicto" value="No fue lo mío">
+                                <span>No fue lo mío</span>
+                            </label>
+                        </div>
+                        <span class="error-campo" id="error-veredicto"></span>
+                    </div>
+
+                    <div class="fila-doble">
+                        <div class="campo-grupo">
+                            <label for="categoria">¿Sobre qué trata tu nota? *</label>
+                            <select id="categoria" name="categoria">
+                                <option value="">Elige una etiqueta...</option>
+                                <option value="opinion-web">Opinión sobre la página / diseño</option>
+                                <option value="sugerencia">Sugerencia o idea de mejora</option>
+                                <option value="recomendar-juego">Recomendar un videojuego</option>
+                                <option value="recomendar-musica">Recomendar música / OST</option>
+                                <option value="recomendar-cine">Recomendar película o serie</option>
+                                <option value="galeria">Comentario sobre los dibujos</option>
+                            </select>
+                            <span class="error-campo" id="error-categoria"></span>
+                        </div>
+
+                        <div class="campo-grupo">
+                            <label for="obra">Obra o sección (opcional)</label>
+                            <input type="text" id="obra" name="obra" placeholder="Ej. Galería, Persona 3, etc.">
+                        </div>
+                    </div>
+
+                    <div class="campo-grupo">
+                        <label for="mensaje">Tu opinión o sugerencia *</label>
+                        <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe con total sinceridad: qué te gustó, qué cambiarías o por qué recomiendas esa obra..."></textarea>
+                        <span class="error-campo" id="error-mensaje"></span>
+                    </div>
+
+                    <button type="submit" id="btn-enviar" class="boton-principal">Enviar</button>
+
+                    <p id="estado-envio" class="mensaje-confirmacion" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer id="pie">
+        <div class="columnas-pie">
+            <div class="columna-marca">
+                <h2>CRÓNICAS AL PASO</h2>
+                <p>
+                    Revista de críticas y memorias. Un espacio independiente dedicado a guardar impresiones 
+                    sobre videojuegos, música y cine sin estigmas y sin prisas.
+                </p>
+            </div>
+
+            <div class="columna-enlaces">
+                <h3>Enlaces rápidos</h3>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="video-juegos.html">Videojuegos</a></li>
+                    <li><a href="musica.html">Música</a></li>
+                    <li><a href="peliculas-y-series.html">Películas y series</a></li>
+                    <li><a href="acercaDe.html">Acerca de</a></li>
+                    <li><a href="multimedia.html">Multimedia</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+
+            <div class="columna-buzon">
+                <h3>Buzón y contacto</h3>
+                <p>
+                    ¿Hay algún juego, álbum o película que creas que debería visitar en una próxima entrada?
+                </p>
+                <a href="contacto.html" class="boton-principal">Escríbeme</a>
+            </div>
+        </div>
+
+        <div class="creditos">
+            <p>© 2026 Crónicas al paso. Todos los derechos reservados.</p>
+            <p>Edición N° 2</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
