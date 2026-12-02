@@ -44,13 +44,12 @@ document.addEventListener('DOMContentLoaded', () => {
             mostrarDiapositiva(indiceActual + 1);
         }, 6500);
     }
-});
 
-const formularioBuzon = document.getElementById('formulario-buzon');
+    const formularioBuzon = document.getElementById('formulario-buzon');
     const estadoEnvio = document.getElementById('estado-envio');
     const btnEnviar = document.getElementById('btn-enviar');
 
-    if (formularioBuzon && estadoEnvio && btnEnviar) {
+    if (formularioBuzon && btnEnviar) {
         const inputNombre = document.getElementById('nombre');
         const inputCorreo = document.getElementById('correo');
         const selectCategoria = document.getElementById('categoria');
@@ -61,6 +60,53 @@ const formularioBuzon = document.getElementById('formulario-buzon');
         const errorVeredicto = document.getElementById('error-veredicto');
         const errorCategoria = document.getElementById('error-categoria');
         const errorMensaje = document.getElementById('error-mensaje');
+
+        const fondoModal = document.createElement('div');
+        fondoModal.style.cssText = 'position:fixed;inset:0;background:rgba(15,15,18,0.72);display:none;align-items:center;justify-content:center;padding:1.25rem;z-index:9999;backdrop-filter:blur(3px);';
+
+        const cajaModal = document.createElement('div');
+        cajaModal.setAttribute('role', 'dialog');
+        cajaModal.setAttribute('aria-modal', 'true');
+        cajaModal.style.cssText = 'background:#fbf9f5;color:#1c1b18;max-width:440px;width:100%;padding:2rem;border-radius:12px;border:1px solid #dfd8cc;box-shadow:0 20px 45px rgba(0,0,0,0.28);text-align:center;font-family:Inter,sans-serif;';
+
+        const etiquetaModal = document.createElement('span');
+        etiquetaModal.textContent = 'BUZÓN DE LA GAVETA';
+        etiquetaModal.style.cssText = 'display:inline-block;font-size:0.72rem;font-weight:700;letter-spacing:0.12em;color:#8c5a32;margin-bottom:0.6rem;';
+
+        const tituloModal = document.createElement('h3');
+        tituloModal.textContent = 'Nota guardada en el buzón';
+        tituloModal.style.cssText = 'font-family:"Playfair Display",serif;font-size:1.55rem;margin:0 0 0.75rem 0;color:#181715;';
+
+        const textoModal = document.createElement('p');
+        textoModal.style.cssText = 'font-size:0.95rem;line-height:1.6;color:#4a463f;margin:0 0 1.5rem 0;';
+
+        const btnCerrarModal = document.createElement('button');
+        btnCerrarModal.type = 'button';
+        btnCerrarModal.textContent = 'Entendido';
+        btnCerrarModal.className = 'boton-principal';
+        btnCerrarModal.style.cssText = 'cursor:pointer;border:none;padding:0.75rem 1.6rem;border-radius:6px;font-weight:600;';
+
+        cajaModal.append(etiquetaModal, tituloModal, textoModal, btnCerrarModal);
+        fondoModal.appendChild(cajaModal);
+        document.body.appendChild(fondoModal);
+
+        function abrirModal(nombreUsuario) {
+            textoModal.textContent = `Gracias, ${nombreUsuario}. Tu mensaje fue enviado correctamente al buzón de Crónicas al paso.`;
+            fondoModal.style.display = 'flex';
+            btnCerrarModal.focus();
+        }
+
+        function cerrarModal() {
+            fondoModal.style.display = 'none';
+        }
+
+        btnCerrarModal.addEventListener('click', cerrarModal);
+        fondoModal.addEventListener('click', (e) => {
+            if (e.target === fondoModal) cerrarModal();
+        });
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && fondoModal.style.display === 'flex') cerrarModal();
+        });
 
         function limpiarError(campo, span) {
             if (campo) campo.classList.remove('campo-invalido');
@@ -84,7 +130,7 @@ const formularioBuzon = document.getElementById('formulario-buzon');
 
         formularioBuzon.addEventListener('submit', (evento) => {
             evento.preventDefault();
-            estadoEnvio.textContent = '';
+            if (estadoEnvio) estadoEnvio.textContent = '';
             let esValido = true;
 
             const nombre = inputNombre.value.trim();
@@ -120,13 +166,9 @@ const formularioBuzon = document.getElementById('formulario-buzon');
             }
 
             if (esValido) {
-                estadoEnvio.textContent = 'Enviado.';
-                btnEnviar.textContent = 'Enviado';
+                abrirModal(nombre);
                 formularioBuzon.reset();
-
-                setTimeout(() => {
-                    btnEnviar.textContent = 'Enviar';
-                }, 3000);
             }
         });
     }
+});
