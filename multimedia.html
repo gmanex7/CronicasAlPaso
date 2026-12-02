@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Multimedia — Crónicas al paso</title>
+    <title>Buzón y Contacto — Crónicas al paso</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
@@ -39,286 +39,107 @@
 
     <main>
         <section id="cabecera-seccion" class="introduccion-pagina">
-            <span class="etiqueta">CUADERNO VISUAL Y SONORO</span>
-            <h2>Trazos propios, cinemáticas y banda sonora</h2>
+            <span class="etiqueta">BUZÓN DE LA GAVETA</span>
+            <h2>Deja tu veredicto, una sugerencia o una obra pendiente</h2>
             <p class="bajada">
-                Un rincón de la gaveta reservado para lo que dibujo y pinto por mi cuenta, junto a las 
-                cinemáticas, tráilers y temas que marcaron mis horas frente a la pantalla.
+                Este cuaderno se escribe en solitario, pero se enriquece con quienes pasan a leer. Dime qué 
+                te pareció el espacio, qué mejorarías o qué historia debería entrar en la próxima edición.
             </p>
         </section>
 
-        <section id="galeria-arte" class="bloque-galeria">
-            <div class="encabezado-bloque">
-                <span class="etiqueta">OBRA GRÁFICA DE GMAN_EX7</span>
-                <h3>Dibujos y pinturas de mi archivo</h3>
+        <section id="seccion-contacto" class="grid-contacto">
+            <aside class="info-buzon">
+                <span class="etiqueta">CORRESPONDENCIA ABIERTA</span>
+                <h3>¿Qué va directo al cajón?</h3>
                 <p>
-                    Ocho piezas hechas a mano entre lápiz, tinta y pincelada suelta que dan identidad 
-                    visual a este espacio.
+                    No hace falta escribir un ensayo largo. Basta una nota rápida para saber que estuviste 
+                    por aquí o para dejar una pista sobre algo que valga la pena descubrir.
                 </p>
-            </div>
 
-            <div class="grid-galeria">
-                <figure class="pieza-arte">
-                    <div class="marco-imagen">
-                        <img src="imagenes/acerca2.jpg" alt="Dibujo a lápiz de tiendas alrededor de una fogata">
-                    </div>
-                    <figcaption>
-                        <span class="tecnica">Lápiz y color sobre papel</span>
-                        <h4>Dibujo N° 1</h4>
-                        <p>
-                            Una serie de tiendas levantadas en tierra árida alrededor de una fogata encendida al 
-                            caer la tarde. Al dibujarlo buscaba transmitir esa sensación de pausa y refugio 
-                            colectivo, como cuando te detienes al final de un viaje largo para entrar en calor 
-                            y compartir historias antes de que caiga la noche.
-                        </p>
-                    </figcaption>
-                </figure>
+                <ul class="lista-motivos">
+                    <li>
+                        <strong>Tu veredicto del sitio:</strong> Si te gustó la estética, si algún dibujo o texto te llamó la atención, o si algo no te convenció.
+                    </li>
+                    <li>
+                        <strong>Sugerencias y mejoras:</strong> Ideas sobre secciones nuevas, detalles visuales o temas que te gustaría ver.
+                    </li>
+                    <li>
+                        <strong>Obras recomendadas:</strong> Ese juego, banda sonora o película que sientes que encaja con el espíritu de esta gaveta.
+                    </li>
+                </ul>
+            </aside>
 
-                <figure class="pieza-arte">
-                    <div class="marco-imagen">
-                        <img src="imagenes/car1.jpg" alt="Pintura de una espada clavada en una roca en medio del bosque">
-                    </div>
-                    <figcaption>
-                        <span class="tecnica">Pintura de trazo suelto</span>
-                        <h4>Pintura N° 2</h4>
-                        <p>
-                            Una espada descansando sobre una roca oscura en medio de un claro rodeado de vegetación 
-                            y destellos cálidos que se filtran desde arriba. Nació pensando en esa mezcla de calma 
-                            y misterio que tienen los bosques antiguos en los videojuegos de aventura, donde un 
-                            objeto quieto parece guardar toda la memoria del lugar.
-                        </p>
-                    </figcaption>
-                </figure>
+            <div class="contenedor-formulario">
+                <form id="formulario-buzon" class="formulario-editorial" action="#" method="post" novalidate>
+                    <div class="fila-doble">
+                        <div class="campo-grupo">
+                            <label for="nombre">Tu nombre o apodo *</label>
+                            <input type="text" id="nombre" name="nombre" placeholder="Ej. Alex / Noctis_99">
+                            <span class="error-campo" id="error-nombre"></span>
+                        </div>
 
-                <figure class="pieza-arte">
-                    <div class="marco-imagen">
-                        <img src="imagenes/car2.jpg" alt="Ilustración de figuras tocando música sobre olas bajo un sol geométrico">
+                        <div class="campo-grupo">
+                            <label for="correo">Correo electrónico *</label>
+                            <input type="email" id="correo" name="correo" placeholder="tu@correo.com">
+                            <span class="error-campo" id="error-correo"></span>
+                        </div>
                     </div>
-                    <figcaption>
-                        <span class="tecnica">Tinta y color</span>
-                        <h4>Dibujo N° 3</h4>
-                        <p>
-                            Siluetas en movimiento tocando instrumentos sobre una onda roja y naranja que flota 
-                            encima del mar azul, bajo un cielo dividido por líneas geométricas. Lo tracé intentando 
-                            visualizar cómo se siente escuchar una canción que te atrapa por completo: como si el 
-                            ritmo te levantara del suelo y ordenara el caos de colores alrededor.
-                        </p>
-                    </figcaption>
-                </figure>
 
-                <figure class="pieza-arte">
-                    <div class="marco-imagen">
-                        <img src="imagenes/car3.jpg" alt="Pintura expresiva de una figura junto a una columna de fuego entre aguas">
+                    <div class="campo-grupo">
+                        <label>¿Qué te pareció Crónicas al paso? *</label>
+                        <div class="grupo-veredicto">
+                            <label class="opcion-veredicto">
+                                <input type="radio" name="veredicto" value="Me encantó">
+                                <span>Me encantó el espacio</span>
+                            </label>
+                            <label class="opcion-veredicto">
+                                <input type="radio" name="veredicto" value="Bien, con cosas por pulir">
+                                <span>Bien, con cosas por pulir</span>
+                            </label>
+                            <label class="opcion-veredicto">
+                                <input type="radio" name="veredicto" value="No fue lo mío">
+                                <span>No fue lo mío</span>
+                            </label>
+                        </div>
+                        <span class="error-campo" id="error-veredicto"></span>
                     </div>
-                    <figcaption>
-                        <span class="tecnica">Pintura expresiva</span>
-                        <h4>Pintura N° 4</h4>
-                        <p>
-                            Una figura de pie junto a una columna de fuego intenso que se alza en medio de dos 
-                            grandes masas de agua pintadas con pinceladas cortas y vibrantes. Quise capturar el 
-                            contraste entre dos fuerzas opuestas —el movimiento furioso del agua y el calor vertical 
-                            del fuego— dejando que el trazo rápido transmitiera toda la tensión de la escena.
-                        </p>
-                    </figcaption>
-                </figure>
 
-                <figure class="pieza-arte">
-                    <div class="marco-imagen">
-                        <img src="imagenes/photo_2026-11-29_20-48-16.jpg" alt="Ilustración de personaje con fondo retro de atardecer">
-                    </div>
-                    <figcaption>
-                        <span class="tecnica">Tinta y color sobre papel</span>
-                        <h4>Dibujo N° 5</h4>
-                        <p>
-                            Retrato de espaldas mirando por encima del hombro, enmarcado dentro de un círculo solar 
-                            de tonos amarillos y naranjas atravesado por franjas oscuras. Mientras entintaba las 
-                            sombras buscaba darle esa estética clásica de cartel retro o portada de los años ochenta, 
-                            donde la postura del personaje lo dice todo sin necesidad de palabras.
-                        </p>
-                    </figcaption>
-                </figure>
+                    <div class="fila-doble">
+                        <div class="campo-grupo">
+                            <label for="categoria">¿Sobre qué trata tu nota? *</label>
+                            <select id="categoria" name="categoria">
+                                <option value="">Elige una etiqueta...</option>
+                                <option value="opinion-web">Opinión sobre la página / diseño</option>
+                                <option value="sugerencia">Sugerencia o idea de mejora</option>
+                                <option value="recomendar-juego">Recomendar un videojuego</option>
+                                <option value="recomendar-musica">Recomendar música / OST</option>
+                                <option value="recomendar-cine">Recomendar película o serie</option>
+                                <option value="galeria">Comentario sobre los dibujos</option>
+                            </select>
+                            <span class="error-campo" id="error-categoria"></span>
+                        </div>
 
-                <figure class="pieza-arte">
-                    <div class="marco-imagen">
-                        <img src="imagenes/photo_2026-11-29_20-48-13.jpg" alt="Retrato fragmentado en estilo vitral multicolor">
+                        <div class="campo-grupo">
+                            <label for="obra">Obra o sección mencionada</label>
+                            <input type="text" id="obra" name="obra" placeholder="Ej. Galería, Persona 3, etc.">
+                        </div>
                     </div>
-                    <figcaption>
-                        <span class="tecnica">Tinta y color geométrico</span>
-                        <h4>Dibujo N° 6</h4>
-                        <p>
-                            Un rostro construido a partir de líneas rectas que cruzan toda la hoja, dividiendo el 
-                            dibujo en decenas de triángulos y planos de colores saturados como si fuera un vitral. 
-                            La idea al hacerlo era experimentar con la fragmentación: ver cómo una expresión sigue 
-                            siendo reconocible incluso cuando está partida en múltiples tonos y ángulos.
-                        </p>
-                    </figcaption>
-                </figure>
 
-                <figure class="pieza-arte">
-                    <div class="marco-imagen">
-                        <img src="imagenes/photo_2026-11-29_20-48-09.jpg" alt="Habitación en perspectiva con ventana al mar y pizarra con fórmulas">
+                    <div class="campo-grupo">
+                        <label for="mensaje">Tu opinión o sugerencia *</label>
+                        <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe con total sinceridad: qué te gustó, qué cambiarías o por qué recomiendas esa obra..."></textarea>
+                        <span class="error-campo" id="error-mensaje"></span>
                     </div>
-                    <figcaption>
-                        <span class="tecnica">Lápices de color y perspectiva</span>
-                        <h4>Dibujo N° 7</h4>
-                        <p>
-                            Una habitación dibujada en perspectiva donde una ventana abierta muestra el horizonte 
-                            del mar al atardecer, mientras la pared opuesta está cubierta por una pizarra llena de 
-                            fórmulas y gráficas. Refleja ese cruce cotidiano entre el estudio y la mente que divaga: 
-                            estar rodeado de números y apuntes mientras una parte de ti mira hacia afuera.
-                        </p>
-                    </figcaption>
-                </figure>
 
-                <figure class="pieza-arte">
-                    <div class="marco-imagen">
-                        <img src="imagenes/photo_2026-11-29_20-48-06.jpg" alt="Pintura de un túnel oscuro con una escalinata iluminada reflejada en el agua">
+                    <div class="campo-grupo">
+                        <label for="pista-extra">Deja una canción o frase al paso (opcional)</label>
+                        <input type="text" id="pista-extra" name="pista-extra" placeholder="Ej. Color Your Night — Lotus Juice">
                     </div>
-                    <figcaption>
-                        <span class="tecnica">Pintura</span>
-                        <h4>Pintura N° 8</h4>
-                        <p>
-                            El interior de un túnel profundo en tonos azules y rojizos que desemboca en una escalinata 
-                            blanca bañada de luz, cuyo resplandor se refleja sobre el agua calma. Al pintarlo pensaba 
-                            en esa sensación de avanzar por un lugar cerrado y silencioso hasta encontrar una salida 
-                            luminosa que invita a subir.
-                        </p>
-                    </figcaption>
-                </figure>
-            </div>
-        </section>
 
-        <section id="audiovisual" class="bloque-videos">
-            <div class="encabezado-bloque">
-                <span class="etiqueta">PANTALLA Y AURICULARES</span>
-                <h3>Cinemáticas, tráilers y banda sonora</h3>
-                <p>
-                    Aperturas que me marcaron desde la primera partida, temas de combate y adelantos de clásicos 
-                    y entregas que guardo con especial cariño.
-                </p>
-            </div>
+                    <button type="submit" class="boton-principal">Guardar nota en el buzón</button>
 
-            <div class="grid-videos">
-                <article class="tarjeta-video">
-                    <div class="contenedor-iframe">
-                        <iframe src="https://www.youtube.com/embed/3bbz23VPnOA" title="Persona 3 Reload: Episode Aigis Opening" allowfullscreen></iframe>
-                    </div>
-                    <div class="info-video">
-                        <span class="etiqueta">01 / APERTURA</span>
-                        <h4>Persona 3 Reload: Episode Aigis</h4>
-                        <p>Una cinemática de apertura cargada de melancolía y estilo que cierra una historia a la que le tengo muchísimo aprecio.</p>
-                    </div>
-                </article>
-
-                <article class="tarjeta-video">
-                    <div class="contenedor-iframe">
-                        <iframe src="https://www.youtube.com/embed/3wcKA9nqyY0" title="Persona 3 Reload Battle BGM" allowfullscreen></iframe>
-                    </div>
-                    <div class="info-video">
-                        <span class="etiqueta">02 / BANDA SONORA</span>
-                        <h4>Persona 3 Reload — Battle BGM</h4>
-                        <p>De esos temas de combate que entran justo en el momento exacto y hacen que cada pelea tenga un ritmo inolvidable.</p>
-                    </div>
-                </article>
-
-                <article class="tarjeta-video">
-                    <div class="contenedor-iframe">
-                        <iframe src="https://www.youtube.com/embed/JKz91RMXfZ8" title="Persona 5 Opening Movie" allowfullscreen></iframe>
-                    </div>
-                    <div class="info-video">
-                        <span class="etiqueta">03 / CINEMÁTICA</span>
-                        <h4>Persona 5 — Opening Movie</h4>
-                        <p>Puro estilo visual y musical en movimiento; es imposible ver esta intro sin quedarse tarareando el tema después.</p>
-                    </div>
-                </article>
-
-                <article class="tarjeta-video">
-                    <div class="contenedor-iframe">
-                        <iframe src="https://www.youtube.com/embed/6l14KsdVqbU" title="Shin Megami Tensei Trailer" allowfullscreen></iframe>
-                    </div>
-                    <div class="info-video">
-                        <span class="etiqueta">04 / TRÁILER</span>
-                        <h4>Shin Megami Tensei — Tráiler</h4>
-                        <p>Una muestra perfecta de esa atmósfera oscura, densa y filosófica que hace tan especial a la saga principal de Atlus.</p>
-                    </div>
-                </article>
-
-                <article class="tarjeta-video">
-                    <div class="contenedor-iframe">
-                        <iframe src="https://www.youtube.com/embed/Tcrb4s9ecd4" title="Persona 4 Revival Teaser Trailer" allowfullscreen></iframe>
-                    </div>
-                    <div class="info-video">
-                        <span class="etiqueta">05 / EN LA MIRA</span>
-                        <h4>Persona 4 Revival — Teaser</h4>
-                        <p>Un adelanto que me ilusiona muchísimo ver cobrar vida de nuevo y que seguramente tendrá su propia crónica en esta gaveta.</p>
-                    </div>
-                </article>
-
-                <article class="tarjeta-video">
-                    <div class="contenedor-iframe">
-                        <iframe src="https://www.youtube.com/embed/j12-ZUIJpLE" title="Persona 3 FES Trailer" allowfullscreen></iframe>
-                    </div>
-                    <div class="info-video">
-                        <span class="etiqueta">06 / RECUERDO</span>
-                        <h4>Persona 3 FES — Tráiler clásico</h4>
-                        <p>El tráiler de la versión con la que conocí esta historia; lo guardo por todo el cariño que le tengo a esa primera experiencia.</p>
-                    </div>
-                </article>
-
-                <article class="tarjeta-video">
-                    <div class="contenedor-iframe">
-                        <iframe src="https://www.youtube.com/embed/Bnt0JxytEpo" title="Persona 4 Golden Trailer" allowfullscreen></iframe>
-                    </div>
-                    <div class="info-video">
-                        <span class="etiqueta">07 / TRÁILER</span>
-                        <h4>Persona 4 Golden — Tráiler</h4>
-                        <p>El adelanto de una aventura inolvidable en Inaba, donde el misterio y la amistad se mezclan con una banda sonora brillante.</p>
-                    </div>
-                </article>
-
-                <article class="tarjeta-video">
-                    <div class="contenedor-iframe">
-                        <iframe src="https://www.youtube.com/embed/t2ZEj8JK2tY" title="Persona 4 Golden Opening Movie" allowfullscreen></iframe>
-                    </div>
-                    <div class="info-video">
-                        <span class="etiqueta">08 / APERTURA</span>
-                        <h4>Persona 4 Golden — Opening</h4>
-                        <p>Llena de color y energía; una de esas intros que nunca salto cuando inicio el juego porque te pone de buen humor al instante.</p>
-                    </div>
-                </article>
-
-                <article class="tarjeta-video">
-                    <div class="contenedor-iframe">
-                        <iframe src="https://www.youtube.com/embed/5Wavn29LMrs" title="Half-Life 1998 Official Trailer" allowfullscreen></iframe>
-                    </div>
-                    <div class="info-video">
-                        <span class="etiqueta">09 / CLÁSICO</span>
-                        <h4>Half-Life (1998) — Tráiler oficial</h4>
-                        <p>Un vistazo al pasado de los videojuegos de acción en primera persona y al inicio del incidente de Black Mesa que cambió la industria.</p>
-                    </div>
-                </article>
-
-                <article class="tarjeta-video">
-                    <div class="contenedor-iframe">
-                        <iframe src="https://www.youtube.com/embed/UKA7JkV51Jw" title="Half-Life 2 Trailer" allowfullscreen></iframe>
-                    </div>
-                    <div class="info-video">
-                        <span class="etiqueta">10 / REFERENCIA</span>
-                        <h4>Half-Life 2 — Tráiler</h4>
-                        <p>El salto técnico y narrativo de Ciudad 17; un adelanto histórico que sigue sorprendiendo por su ambientación y físicas.</p>
-                    </div>
-                </article>
-
-                <article class="tarjeta-video">
-                    <div class="contenedor-iframe">
-                        <iframe src="https://www.youtube.com/embed/wuFfiTEr2yc" title="The Legend of Zelda: Ocarina of Time Trailer" allowfullscreen></iframe>
-                    </div>
-                    <div class="info-video">
-                        <span class="etiqueta">11 / LEYENDA</span>
-                        <h4>Zelda: Ocarina of Time — Tráiler</h4>
-                        <p>El cierre perfecto de la sesión: un clásico eterno de aventura y exploración que marcó para siempre la forma de contar historias en 3D.</p>
-                    </div>
-                </article>
+                    <p id="estado-envio" class="mensaje-confirmacion" aria-live="polite"></p>
+                </form>
             </div>
         </section>
     </main>
@@ -360,5 +181,7 @@
             <p>Edición N° 2</p>
         </div>
     </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
