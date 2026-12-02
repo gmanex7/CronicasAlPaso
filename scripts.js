@@ -47,9 +47,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const formularioBuzon = document.getElementById('formulario-buzon');
     const estadoEnvio = document.getElementById('estado-envio');
-    const btnEnviar = document.getElementById('btn-enviar');
 
-    if (formularioBuzon && btnEnviar) {
+    if (formularioBuzon) {
         const inputNombre = document.getElementById('nombre');
         const inputCorreo = document.getElementById('correo');
         const selectCategoria = document.getElementById('categoria');
@@ -61,30 +60,31 @@ document.addEventListener('DOMContentLoaded', () => {
         const errorCategoria = document.getElementById('error-categoria');
         const errorMensaje = document.getElementById('error-mensaje');
 
+        // Ventana emergente reutilizando las clases de style.css
         const fondoModal = document.createElement('div');
-        fondoModal.style.cssText = 'position:fixed;inset:0;background:rgba(15,15,18,0.72);display:none;align-items:center;justify-content:center;padding:1.25rem;z-index:9999;backdrop-filter:blur(3px);';
+        fondoModal.style.cssText = 'position:fixed;inset:0;background:rgba(20,20,20,0.75);display:none;align-items:center;justify-content:center;padding:1.2rem;z-index:9999;';
 
         const cajaModal = document.createElement('div');
+        cajaModal.className = 'contenedor-formulario';
         cajaModal.setAttribute('role', 'dialog');
         cajaModal.setAttribute('aria-modal', 'true');
-        cajaModal.style.cssText = 'background:#fbf9f5;color:#1c1b18;max-width:440px;width:100%;padding:2rem;border-radius:12px;border:1px solid #dfd8cc;box-shadow:0 20px 45px rgba(0,0,0,0.28);text-align:center;font-family:Inter,sans-serif;';
+        cajaModal.style.cssText = 'max-width:440px;width:100%;text-align:center;';
 
         const etiquetaModal = document.createElement('span');
+        etiquetaModal.className = 'etiqueta';
         etiquetaModal.textContent = 'BUZÓN DE LA GAVETA';
-        etiquetaModal.style.cssText = 'display:inline-block;font-size:0.72rem;font-weight:700;letter-spacing:0.12em;color:#8c5a32;margin-bottom:0.6rem;';
 
         const tituloModal = document.createElement('h3');
-        tituloModal.textContent = 'Nota guardada en el buzón';
-        tituloModal.style.cssText = 'font-family:"Playfair Display",serif;font-size:1.55rem;margin:0 0 0.75rem 0;color:#181715;';
+        tituloModal.textContent = 'Nota enviada';
+        tituloModal.style.marginBottom = '0.8rem';
 
         const textoModal = document.createElement('p');
-        textoModal.style.cssText = 'font-size:0.95rem;line-height:1.6;color:#4a463f;margin:0 0 1.5rem 0;';
+        textoModal.style.marginBottom = '1.5rem';
 
         const btnCerrarModal = document.createElement('button');
         btnCerrarModal.type = 'button';
-        btnCerrarModal.textContent = 'Entendido';
         btnCerrarModal.className = 'boton-principal';
-        btnCerrarModal.style.cssText = 'cursor:pointer;border:none;padding:0.75rem 1.6rem;border-radius:6px;font-weight:600;';
+        btnCerrarModal.textContent = 'Entendido';
 
         cajaModal.append(etiquetaModal, tituloModal, textoModal, btnCerrarModal);
         fondoModal.appendChild(cajaModal);
